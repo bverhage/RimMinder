@@ -1,4 +1,4 @@
-﻿bin/
+bin/
 obj/
 .vs/
 *.user
@@ -8,3 +8,4 @@ obj/
 ModManager/
 .testdata/
 Tests/*/1.6/Assemblies/
+Tests/*/1.7/Assemblies/

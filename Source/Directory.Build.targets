@@ -1,0 +1,14 @@
+<Project InitialTargets="CheckRimWorldVersion">
+
+  <!-- InitialTargets: runs before the SDK's own checks, which would otherwise only say "TargetFramework is empty". -->
+  <Target Name="CheckRimWorldVersion">
+    <Error Condition="'$(RimWorldVersion)' != '1.6' And '$(RimWorldVersion)' != '1.7'" Text="RimWorldVersion must be 1.6 or 1.7, not '$(RimWorldVersion)'." />
+  </Target>
+
+  <!-- Clear errors instead of hundreds of "type not found" ones when the game or Harmony isn't where we look. -->
+  <Target Name="CheckRimWorldReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(RimWorldManaged)/Assembly-CSharp.dll')" Text="RimWorld's Assembly-CSharp.dll not found in '$(RimWorldManaged)'. Pass -p:RimWorldDir=... (1.7) or -p:RimWorldManaged=..." />
+    <Error Condition="'$(RimWorldVersion)' == '1.7' And !Exists('$(HarmonyDll)')" Text="Harmony's 1.7 0Harmony.dll not found at '$(HarmonyDll)'. Subscribe to Harmony on the Workshop or pass -p:HarmonyDll=..." />
+  </Target>
+
+</Project>

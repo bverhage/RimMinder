@@ -1,6 +1,14 @@
 # Testing RimMinder
 
-## 1. Automated test (about 2 minutes)
+## On the Mac (RimWorld 1.7)
+
+The automated test launcher below is Windows-only for now. On the Mac:
+
+1. `dotnet build -c Release Source/RimMinder` and `dotnet build -c Release Source/RimMinder.SelfTest`: both without errors.
+2. `dotnet run tools/check-patch-targets.cs`: "All Harmony targets match."
+3. Install the mod (for Billy: through the mod manager) and go through the manual checklist in section 2 in a normal game.
+
+## 1. Automated test (about 2 minutes, Windows)
 
 ```
 .\tools\test-launch.cmd -SelfTest -Quit

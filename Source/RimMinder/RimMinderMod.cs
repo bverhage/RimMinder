@@ -44,7 +44,8 @@ namespace RimMinder
         {
             Instance = this;
             settings = GetSettings<RimMinderSettings>();
-            new Harmony("theB52.RimMinder").PatchAll();
+            // Explicit assembly: Harmony 3 (RimWorld 1.7) deprecates the automatic lookup; works on Harmony 2 too.
+            new Harmony("theB52.RimMinder").PatchAll(typeof(RimMinderMod).Assembly);
         }
 
         public static void SaveSettings() => Instance.WriteSettings();

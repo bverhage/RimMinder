@@ -3,10 +3,11 @@
   <name>RimMinder</name>
   <author>the B52</author>
   <packageId>theB52.RimMinder</packageId>
-  <modVersion>0.4.0</modVersion>
+  <modVersion>0.5.0</modVersion>
   <url>https://github.com/bverhage/RimMinder</url>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>
