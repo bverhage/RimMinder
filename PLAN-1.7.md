@@ -1,6 +1,6 @@
 # Plan: RimMinder on RimWorld 1.7 (Mac)
 
-Status: built and installed 2026-12-21; waiting for Billy's in-game check. Owner: Billy. Scope: make RimMinder 0.4.0 build and load on RimWorld 1.7 (1.7.5041) and install it on Billy's Mac. Keep 1.6 working.
+Status: done 2026-12-21. Built, installed, confirmed in-game by Billy, released as v0.5.0. Owner: Billy. Scope: make RimMinder 0.4.0 build and load on RimWorld 1.7 (1.7.5041) and install it on Billy's Mac. Keep 1.6 working.
 
 ## 1. Facts this plan rests on (checked on this Mac, not assumed)
 
